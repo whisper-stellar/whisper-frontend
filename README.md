@@ -25,10 +25,6 @@ See [`whspr_stellar`](../whspr_stellar) for the contract source, and [`whisper-b
 
 Not yet added, but part of the intended architecture: a Stellar wallet connector (e.g. `@stellar/freighter-api` or Stellar Wallets Kit) and an API client for `whisper-backend`.
 
-## Current Status
-
-This repo is at the **scaffold stage** — the stock `create-next-app` starter page. No wallet connection, API calls, or app-specific routes/components exist yet; the structure below reflects what's actually here plus the intended layout for the real app.
-
 ## Project Structure
 
 ### As it exists today
